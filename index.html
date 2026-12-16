@@ -67,7 +67,7 @@ html{scroll-padding-top:64px}
   <div class="score">
     <div class="tot">
       <div class="side"><div class="nm C">Chesters</div><div class="pts" id="tC">0</div></div>
-      <div class="mid"><b id="mlead">All square</b><span id="played">0 of 28 matches complete</span></div>
+      <div class="mid"><b id="mlead">All square</b><span id="played">0 of 27 matches complete</span></div>
       <div class="side r"><div class="nm G">Griswolds</div><div class="pts" id="tG">0</div></div>
     </div>
     <div class="track" aria-hidden="true"><i class="tc" id="bC" style="width:0"></i><i class="tg" id="bG" style="width:0"></i><span class="half"></span></div>
@@ -107,7 +107,7 @@ html{scroll-padding-top:64px}
 </style>
 <section class="wrap band" id="rounds">
   <h2>Schedule &amp; pairings</h2>
-  <p style="margin:0;color:var(--mute)">Every group is two Chesters and two Griswolds. Fourball sessions play three matches inside each group: the fourball plus two singles. Alternate shot sessions play one match per group. Official scoring lives in Golf Genius; results land here once posted.</p>
+  <p style="margin:0;color:var(--mute)">Every group is two Chesters and two Griswolds. Fourball sessions play three matches inside each group: the fourball plus two singles. Alternate shot sessions play one match per group, and Friday afternoon is one all-four team scramble on the Kids Course. Official scoring lives in Golf Genius; results land here once posted.</p>
   <div id="days"></div>
 </section>
 
@@ -124,7 +124,7 @@ html{scroll-padding-top:64px}
 <section class="wrap band" id="teams">
   <h2>Teams</h2>
   <div class="tg2" id="teamCards"></div>
-  <p class="mx">Drafted December 15, 2026. The rotation gives every player each teammate as a partner exactly twice and a singles match against every player on the other team exactly once.</p>
+  <p class="mx">Drafted December 15, 2026. The rotation gives every player each teammate as a partner at least once and a singles match against every player on the other team exactly once. Friday afternoon, all four play together.</p>
 </section>
 
 <style>
@@ -178,14 +178,15 @@ footer{text-align:center;padding:10px 16px 40px;color:var(--mute);font-size:14px
     <p>Example: you reach 12 with two holes to play and win both. Those two holes earn 0, so the match total comes in under 18.</p>
   </div></details>
   <details><summary>How many points are there, and what wins?</summary><div>
-    <p>There are 28 matches: 24 across the four fourball sessions (a fourball and two singles in each of the two groups) plus 4 alternate shot matches. Because of the 12-point cap, the total in play isn't fixed, so the team with more points after the last match wins The Sparky.</p>
-    <p>A team clinches early once its lead is bigger than 12 points times the matches still to play, since no one can gain more than 12 in a match.</p>
-    <p>What happens at 252–252? <span class="tbd">Commissioner to confirm</span></p>
+    <p>There are 27 matches: 24 across the four fourball sessions (a fourball and two singles in each of the two groups), 2 alternate shot matches on Saturday afternoon, and Friday afternoon's 15-hole team scramble. Because of the 12-point cap, the total in play isn't fixed, so the team with more points after the last match wins The Sparky.</p>
+    <p>A team clinches early once its lead is bigger than everything the other side could still earn: 12 points per remaining 18-hole match, plus 15 if the scramble hasn't been played.</p>
+    <p>What happens if it ends in a tie? <span class="tbd">Commissioner to confirm</span></p>
   </div></details>
   <details><summary>What are the formats?</summary><div>
     <p><b>Fourball:</b> each player plays his own ball; the better score of each pair counts on every hole.</p>
     <p><b>Individual (singles):</b> one Chester against one Griswold, played inside the same group as the fourball, at the same time.</p>
     <p><b>Alternate shot:</b> partners play one ball, taking turns hitting shots, and alternate who tees off on each hole.</p>
+    <p><b>Team scramble (Friday afternoon):</b> all four Chesters against all four Griswolds on the 15-hole Kids Course. Everyone hits, the team picks its best shot, and everyone plays from there. Each hole won is 1 point and a halve is ½, so 15 points are available. Whether the 12-point cap applies to the scramble: <span class="tbd">Commissioner to confirm</span></p>
   </div></details>
   <details><summary>Are handicap strokes used?</summary><div>
     <p>Matches are scored in Golf Genius, and strokes follow whatever allowances are set up there. <span class="tbd">Commissioner to confirm allowances</span></p>
@@ -194,8 +195,8 @@ footer{text-align:center;padding:10px 16px 40px;color:var(--mute);font-size:14px
     <p>Golf Genius is the official scorer. The commissioner posts results to this page after each session, so the totals above may lag the live app a bit.</p>
   </div></details>
   <details><summary>What should I know about the courses?</summary><div>
-    <p>We play two courses: Old Barnwell and The Gilroy, its second course on the same property, at 2732 Andrews Circle, Aiken, SC 29803.</p>
-    <p>Both courses are walking-only, with caddies required. Friday and Saturday are 36-hole days on foot, so pace yourselves and pack accordingly.</p>
+    <p>We play Old Barnwell, The Gilroy (its second course on the same property) and, on Friday afternoon, the 15-hole Kids Course. All at 2732 Andrews Circle, Aiken, SC 29803.</p>
+    <p>Old Barnwell and The Gilroy are walking-only, with caddies required. Friday (33 holes) and Saturday (36 holes) are long days on foot, so pace yourselves and pack accordingly.</p>
   </div></details>
   <details><summary>Which tees do we play?</summary><div>
     <p><b>Old Barnwell:</b> Peter and Rokki play the White tees (W). Everyone else plays the Red/White combo (RW).</p>
@@ -224,8 +225,8 @@ const SES=[
   g:[[['Peter','Jody'],['Rokki','Marcos']],[['Chris','JR'],['Scott','Buddy']]]},
  {id:'friam',day:'Friday, December 18',ty:'Fourball & Individual',course:'The Gilroy',t:['11:00 AM','11:15 AM'],iso:['2026-12-18T11:00','2026-12-18T11:15'],
   g:[[['Peter','Chris'],['Marcos','Buddy']],[['Jody','JR'],['Rokki','Scott']]]},
- {id:'fripm',day:'Friday, December 18',ty:'Alternate Shot',course:'Old Barnwell',t:['1:36 PM','1:48 PM'],iso:['2026-12-18T13:36','2026-12-18T13:48'],
-  g:[[['Peter','JR'],['Marcos','Scott']],[['Jody','Chris'],['Rokki','Buddy']]]},
+ {id:'fripm',day:'Friday, December 18',ty:'Team Scramble',course:'The Kids Course',t:['Time TBD'],iso:[null],
+  g:[[['Peter','Jody','Chris','JR'],['Rokki','Marcos','Scott','Buddy']]]},
  {id:'satam',day:'Saturday, December 19',ty:'Fourball & Individual',course:'Old Barnwell',t:['8:00 AM','8:12 AM'],iso:['2026-12-19T08:00','2026-12-19T08:12'],
   g:[[['Peter','JR'],['Buddy','Rokki']],[['Jody','Chris'],['Scott','Marcos']]]},
  {id:'satpm',day:'Saturday, December 19',ty:'Alternate Shot',course:'The Gilroy',t:['1:20 PM','1:40 PM'],iso:['2026-12-19T13:20','2026-12-19T13:40'],
@@ -241,8 +242,8 @@ const fmtP=p=>Number.isInteger(p)?String(p):p.toFixed(1);
 const nm=k=>PL[k][0];
 const pair=a=>a.join(' & ');
 /* Tees: Peter & Rokki play White everywhere; everyone else plays Red/White combo at Old Barnwell, Red at The Gilroy */
-const tee=(k,course)=>k==='Peter'||k==='Rokki'?'W':course==='Old Barnwell'?'RW':'R';
-const lab=(ks,course)=>ks.map(k=>`${k} (${tee(k,course)})`).join(' & ');
+const tee=(k,course)=>course==='The Kids Course'?'':k==='Peter'||k==='Rokki'?'W':course==='Old Barnwell'?'RW':'R';
+const lab=(ks,course)=>ks.map(k=>tee(k,course)?`${k} (${tee(k,course)})`:k).join(' & ');
 
 /* lights */
 const L=$('lights');
@@ -255,25 +256,27 @@ const lro=new ResizeObserver(drawLights);lro.observe(L);
 /* build matches */
 const matches=[];
 SES.forEach(s=>s.g.forEach((g,gi)=>{const [c,gr]=g,base=`${s.id}-${gi+1}`;
- if(s.ty==='Alternate Shot')matches.push({id:base+'-as',s,gi,kind:'Alternate shot',c:pair(c),g:pair(gr),cs:c,gs:gr});
- else{matches.push({id:base+'-fb',s,gi,kind:'Fourball',c:pair(c),g:pair(gr),cs:c,gs:gr});
-  matches.push({id:base+'-s1',s,gi,kind:'Singles',c:c[0],g:gr[0],cs:[c[0]],gs:[gr[0]]});
-  matches.push({id:base+'-s2',s,gi,kind:'Singles',c:c[1],g:gr[1],cs:[c[1]],gs:[gr[1]]});}}));
+ /* max = most points one side can earn in the match (12-point cap on 18-hole matches; 15-hole scramble has 15 available) */
+ if(s.ty==='Team Scramble')matches.push({id:base+'-sc',s,gi,kind:'Team scramble · 15 holes, 15 points',c:pair(c),g:pair(gr),cs:c,gs:gr,max:15});
+ else if(s.ty==='Alternate Shot')matches.push({id:base+'-as',s,gi,kind:'Alternate shot',c:pair(c),g:pair(gr),cs:c,gs:gr,max:12});
+ else{matches.push({id:base+'-fb',s,gi,kind:'Fourball',c:pair(c),g:pair(gr),cs:c,gs:gr,max:12});
+  matches.push({id:base+'-s1',s,gi,kind:'Singles',c:c[0],g:gr[0],cs:[c[0]],gs:[gr[0]],max:12});
+  matches.push({id:base+'-s2',s,gi,kind:'Singles',c:c[1],g:gr[1],cs:[c[1]],gs:[gr[1]],max:12});}}));
 const res=m=>{const r=RESULTS[m.id];return Array.isArray(r)&&r.length===2&&r.every(x=>typeof x==='number'&&isFinite(x))?r:null;};
 
 /* scoreboard */
 /* 12-point cap: a match can total less than 18, so the race is simply most points at the end.
-   The most either side can still add is 12 per unplayed match. */
+   The most either side can still add is each unplayed match's max (12, or 15 for the scramble). */
 let C=0,G=0,done=0;
 matches.forEach(m=>{const r=res(m);if(r){C+=r[0];G+=r[1];done++;}});
 $('tC').textContent=fmtP(C);$('tG').textContent=fmtP(G);
 $('played').textContent=`${done} of ${matches.length} matches complete`;
 const tot=C+G;$('bC').style.width=(tot?C/tot*100:0)+'%';$('bG').style.width=(tot?G/tot*100:0)+'%';
-const diff=Math.abs(C-G),lead=C>G?'Chesters':'Griswolds',rem=matches.length-done,maxLeft=12*rem;
+const diff=Math.abs(C-G),lead=C>G?'Chesters':'Griswolds',rem=matches.length-done,maxLeft=matches.reduce((a,m)=>a+(res(m)?0:m.max),0);
 $('mlead').textContent=diff?`${lead} +${fmtP(diff)}`:'All square';
 let st;
 if(!done)st='No results posted yet. First tee: Thursday 12:48 PM at Old Barnwell.';
-else if(!rem)st=diff?`The ${lead} win The Sparky III!`:'Dead even after all 28 matches. Tiebreak goes to the commissioner.';
+else if(!rem)st=diff?`The ${lead} win The Sparky III!`:`Dead even after all ${matches.length} matches. Tiebreak goes to the commissioner.`;
 else if(diff>maxLeft)st=`The ${lead} have clinched The Sparky III. A ${fmtP(diff)}-point lead with at most ${maxLeft} left in play.`;
 else if(!diff)st=`All square with ${rem} matches left. Either side can still add up to ${maxLeft} points.`;
 else st=`${lead} lead by ${fmtP(diff)} with ${rem} matches left. The most the trailing side can still add is ${maxLeft}${diff===maxLeft?', just enough to tie':''}.`;
@@ -281,7 +284,7 @@ $('status').textContent=st;
 
 /* next tee time (Aiken is Eastern time, UTC-5 in December) */
 const now=Date.now();
-const tees=[];SES.forEach(s=>s.iso.forEach((t,i)=>tees.push({at:Date.parse(t+':00-05:00'),s,i})));
+const tees=[];SES.forEach(s=>s.iso.forEach((t,i)=>{if(t)tees.push({at:Date.parse(t+':00-05:00'),s,i});}));
 const nx=tees.find(x=>x.at>now-15*60000);
 if(nx){const g=nx.s.g[nx.i];$('next').textContent=`Next up: ${nx.s.day.split(',')[0]} ${nx.s.t[nx.i]} at ${nx.s.course}. ${pair(g[0])} vs. ${pair(g[1])} (${nx.s.ty.toLowerCase()}).`;}
 else $('next').textContent='All rounds are complete. See you at The Sparky IV.';
@@ -293,7 +296,7 @@ let html='',lastDay='';
 SES.forEach(s=>{
  if(s.day!==lastDay){if(lastDay)html+=dinner(lastDay)+'</div>';html+=`<div class="day"><h3>${s.day}</h3>`;lastDay=s.day;}
  const ms=matches.filter(m=>m.s===s);let sc=0,sg=0,any=false;ms.forEach(m=>{const r=res(m);if(r){sc+=r[0];sg+=r[1];any=true;}});
- html+=`<div class="ses"><div class="hd"><div><div class="ty">${s.ty}</div><div class="meta">${s.course} · ${ms.length} matches · up to ${ms.length*12} points per side</div></div>${any?`<div class="sum"><span class="C">Chesters ${fmtP(sc)}</span> · <span class="G">Griswolds ${fmtP(sg)}</span></div>`:''}</div><div class="grps">`;
+ html+=`<div class="ses"><div class="hd"><div><div class="ty">${s.ty}</div><div class="meta">${s.course} · ${ms.length} match${ms.length>1?'es':''} · up to ${ms.reduce((a,m)=>a+m.max,0)} points per side</div></div>${any?`<div class="sum"><span class="C">Chesters ${fmtP(sc)}</span> · <span class="G">Griswolds ${fmtP(sg)}</span></div>`:''}</div><div class="grps">`;
  s.g.forEach((g,gi)=>{
   html+=`<div class="grp"><div class="tt">${s.t[gi]}<small>Group ${gi+1}</small></div>`;
   ms.filter(m=>m.gi===gi).forEach(m=>{const r=res(m);
