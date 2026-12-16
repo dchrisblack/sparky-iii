@@ -227,7 +227,7 @@ const SES=[
   g:[[['Peter','Chris'],['Marcos','Buddy']],[['Jody','JR'],['Rokki','Scott']]]},
  {id:'fripm',day:'Friday, December 18',ty:'Team Scramble',course:'The Kids Course',t:['Time TBD'],iso:[null],
   g:[[['Peter','Jody','Chris','JR'],['Rokki','Marcos','Scott','Buddy']]]},
- {id:'satam',day:'Saturday, December 19',ty:'Fourball & Individual',course:'Old Barnwell',t:['8:00 AM','8:12 AM'],iso:['2026-12-19T08:00','2026-12-19T08:12'],
+ {id:'satam',day:'Saturday, December 19',ty:'Fourball & Individual',course:'Old Barnwell',t:['9:36 AM','9:48 AM'],iso:['2026-12-19T09:36','2026-12-19T09:48'],note:'Tentative: the club may move these from 8:00 and 8:12 AM. Check before you head out.',
   g:[[['Peter','JR'],['Buddy','Rokki']],[['Jody','Chris'],['Scott','Marcos']]]},
  {id:'satpm',day:'Saturday, December 19',ty:'Alternate Shot',course:'The Gilroy',t:['2:10 PM','2:25 PM'],iso:['2026-12-19T14:10','2026-12-19T14:25'],
   g:[[['Peter','Chris'],['Rokki','Scott']],[['Jody','JR'],['Marcos','Buddy']]]},
@@ -296,7 +296,7 @@ let html='',lastDay='';
 SES.forEach(s=>{
  if(s.day!==lastDay){if(lastDay)html+=dinner(lastDay)+'</div>';html+=`<div class="day"><h3>${s.day}</h3>`;lastDay=s.day;}
  const ms=matches.filter(m=>m.s===s);let sc=0,sg=0,any=false;ms.forEach(m=>{const r=res(m);if(r){sc+=r[0];sg+=r[1];any=true;}});
- html+=`<div class="ses"><div class="hd"><div><div class="ty">${s.ty}</div><div class="meta">${s.course} · ${ms.length} match${ms.length>1?'es':''} · up to ${ms.reduce((a,m)=>a+m.max,0)} points per side</div></div>${any?`<div class="sum"><span class="C">Chesters ${fmtP(sc)}</span> · <span class="G">Griswolds ${fmtP(sg)}</span></div>`:''}</div><div class="grps">`;
+ html+=`<div class="ses"><div class="hd"><div><div class="ty">${s.ty}</div><div class="meta">${s.course} · ${ms.length} match${ms.length>1?'es':''} · up to ${ms.reduce((a,m)=>a+m.max,0)} points per side</div>${s.note?`<div class="tbd" style="margin-top:6px">${esc(s.note)}</div>`:''}</div>${any?`<div class="sum"><span class="C">Chesters ${fmtP(sc)}</span> · <span class="G">Griswolds ${fmtP(sg)}</span></div>`:''}</div><div class="grps">`;
  s.g.forEach((g,gi)=>{
   html+=`<div class="grp"><div class="tt">${s.t[gi]}<small>Group ${gi+1}</small></div>`;
   ms.filter(m=>m.gi===gi).forEach(m=>{const r=res(m);
