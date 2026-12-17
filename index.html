@@ -83,7 +83,7 @@ html{scroll-padding-top:64px}
 .nav a:hover,.nav a:focus-visible{background:var(--panel);outline:2px solid var(--line)}
 </style>
 <nav class="nav" aria-label="Sections"><div class="wrap">
-  <a href="#rounds">Schedule &amp; pairings</a><a href="#teams">Teams</a><a href="#trophy">The trophy</a><a href="#faq">FAQ &amp; rules</a>
+  <a href="#rounds">Schedule &amp; pairings</a><a href="#teams">Teams</a><a href="#players">Players</a><a href="#trophy">The trophy</a><a href="#faq">FAQ &amp; rules</a>
 </div></nav>
 
 <style>
@@ -125,6 +125,32 @@ html{scroll-padding-top:64px}
   <h2>Teams</h2>
   <div class="tg2" id="teamCards"></div>
   <p class="mx">Drafted December 15, 2026. The rotation gives every player each teammate as a partner at least once and a singles match against every player on the other team exactly once. Friday afternoon, all four play together.</p>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px}
+.cards a{display:block;border-radius:14px;overflow:hidden;box-shadow:0 2px 0 var(--line);transition:transform .2s}
+.cards a:hover,.cards a:focus-visible{transform:translateY(-3px);outline:3px solid var(--gold)}
+.cards img{display:block;width:100%;height:auto;aspect-ratio:4/5;background:#1a1420}
+.cards h3{font:700 20px 'Barlow Condensed',sans-serif;margin:18px 0 10px}
+</style>
+<section class="wrap band" id="players">
+  <h2>Meet the players</h2>
+  <p style="margin:0 0 6px;color:var(--mute)">Official ugly-sweater cards. Tap one to open it full size.</p>
+  <h3 class="C">The Chesters</h3>
+  <div class="cards">
+    <a href="cards/chris.jpg"><img src="cards/chris.jpg" width="720" height="900" loading="lazy" alt="Chris Black ugly-sweater card"></a>
+    <a href="cards/jody.jpg"><img src="cards/jody.jpg" width="720" height="900" loading="lazy" alt="Jody Pelfrey ugly-sweater card"></a>
+    <a href="cards/jr.jpg"><img src="cards/jr.jpg" width="720" height="900" loading="lazy" alt="JR Remington ugly-sweater card"></a>
+    <a href="cards/peter.jpg"><img src="cards/peter.jpg" width="720" height="900" loading="lazy" alt="Peter Sherwin ugly-sweater card"></a>
+  </div>
+  <h3 class="G">The Griswolds</h3>
+  <div class="cards">
+    <a href="cards/rokki.jpg"><img src="cards/rokki.jpg" width="720" height="900" loading="lazy" alt="Rokki Rogan ugly-sweater card"></a>
+    <a href="cards/marcos.jpg"><img src="cards/marcos.jpg" width="720" height="900" loading="lazy" alt="Marcos Peet ugly-sweater card"></a>
+    <a href="cards/buddy.jpg"><img src="cards/buddy.jpg" width="720" height="900" loading="lazy" alt="Buddy Martin ugly-sweater card"></a>
+    <a href="cards/scott.jpg"><img src="cards/scott.jpg" width="720" height="900" loading="lazy" alt="Scott Carson ugly-sweater card"></a>
+  </div>
 </section>
 
 <style>
