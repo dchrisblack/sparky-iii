@@ -77,13 +77,49 @@ html{scroll-padding-top:64px}
 </section>
 
 <style>
+.champ{margin-top:18px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.cbox{background:var(--c);color:#fff;border-radius:18px;padding:clamp(18px,3vw,28px);position:relative;overflow:hidden}
+.cbox::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(242,193,78,.25)}
+.cbox .kick{color:#ffe9a8}
+.cbox h2{font-size:clamp(28px,4.4vw,44px);margin:6px 0 10px;color:#fff}
+.cbox .fs{font:400 clamp(40px,7vw,64px)/1 Bungee,sans-serif;color:var(--gold)}
+.cbox p{margin:12px 0 0;font-size:17px;max-width:46ch;position:relative}
+.mvp{background:var(--panel);border:3px solid var(--gold);border-radius:18px;padding:16px;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:16px;align-items:center}
+.mvp img{width:100%;height:auto;border-radius:10px;display:block}
+.mvp .tag{display:inline-block;background:var(--gold);color:#1c1410;font:400 15px Bungee,sans-serif;border-radius:6px;padding:2px 8px}
+.mvp h3{font-size:clamp(22px,3vw,30px);margin:8px 0 6px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 18px;font:700 18px 'Barlow Condensed',sans-serif}
+.stats b{display:block;font:400 26px Bungee,sans-serif;color:var(--c)}
+.mvp p{margin:8px 0 0;font-size:15px;color:var(--mute)}
+@media(max-width:760px){.champ{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.mvp{grid-template-columns:minmax(0,1fr)}.mvp img{max-width:220px}}
+</style>
+<section class="wrap champ" id="champions">
+  <div class="cbox">
+    <div class="kick">Final · Sunday, December 20, 2026</div>
+    <h2>The Chesters win The Sparky III</h2>
+    <div class="fs">193 – 172</div>
+    <p>Dead even after Friday. Peter, Jody, Chris and JR won Saturday morning by 13, split the alternate shot 13 to 13, then closed it out Sunday at Old Barnwell, 58 to 50.</p>
+  </div>
+  <div class="mvp">
+    <a href="cards/jody.jpg"><img src="cards/jody.jpg" width="720" height="900" alt="Jody Pelfrey ugly-sweater card"></a>
+    <div>
+      <span class="tag">MVP</span>
+      <h3>Jody Pelfrey</h3>
+      <div class="stats"><span><b>79.5</b>match points, most on the trip</span><span><b>8–0</b>won every match he played</span><span><b>3–0</b>in singles</span></div>
+      <p>A perfect week: two fourballs, an alternate shot, the scramble and three singles, all wins. Next best was JR with 74.5.</p>
+    </div>
+  </div>
+</section>
+
+<style>
 .nav{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line);margin-top:22px}
 .nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px}
 .nav a{flex:none;text-decoration:none;font:600 17px 'Barlow Condensed',sans-serif;padding:10px 14px;border-radius:10px;min-height:44px;display:flex;align-items:center}
 .nav a:hover,.nav a:focus-visible{background:var(--panel);outline:2px solid var(--line)}
 </style>
 <nav class="nav" aria-label="Sections"><div class="wrap">
-  <a href="#rounds">Schedule &amp; pairings</a><a href="#teams">Teams</a><a href="#players">Players</a><a href="#trophy">The trophy</a><a href="#faq">FAQ &amp; rules</a>
+  <a href="#rounds">Schedule &amp; pairings</a><a href="#teams">Teams</a><a href="#players">Players</a><a href="#photos">Photos</a><a href="#trophy">The trophy</a><a href="#faq">FAQ &amp; rules</a>
 </div></nav>
 
 <style>
@@ -154,6 +190,24 @@ html{scroll-padding-top:64px}
 </section>
 
 <style>
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.gal figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.gal img,.gal video{display:block;width:100%;height:240px;object-fit:cover;background:#1a1420}
+.gal figcaption{padding:10px 12px;font:600 17px/1.3 'Barlow Condensed',sans-serif;color:var(--mute)}
+</style>
+<section class="wrap band" id="photos">
+  <h2>Trip photos</h2>
+  <div class="gal">
+    <figure><a href="photos/frosty.jpg"><img src="photos/frosty.jpg" width="1400" height="1050" loading="lazy" alt="Frost on the course at sunrise, seen from under the clubhouse porch"></a><figcaption>A frosty start to Sunday.</figcaption></figure>
+    <figure><a href="photos/tee-shot.jpg"><img src="photos/tee-shot.jpg" width="1050" height="1400" loading="lazy" alt="A player tees off as the group and caddies look on, past a big bunker"></a><figcaption>Teeing off under blue skies.</figcaption></figure>
+    <figure><video src="photos/bunker.mp4" poster="photos/bunker-poster.jpg" controls playsinline preload="none" aria-label="Video of a bunker shot"></video><figcaption>Out of the sand on Sunday. Tap to play.</figcaption></figure>
+    <figure><a href="photos/cart.jpg"><img src="photos/cart.jpg" width="1400" height="1050" loading="lazy" alt="Two players hamming it up beside a golf cart on the fairway"></a><figcaption>Your chariot awaits.</figcaption></figure>
+    <figure><a href="photos/terrace.jpg"><img src="photos/terrace.jpg" width="1280" height="960" loading="lazy" alt="All eight players around a table on the clubhouse terrace, with the trophy on the table"></a><figcaption>All eight on the terrace, trophy at the head of the table.</figcaption></figure>
+    <figure><a href="photos/trophy-time.jpg"><img src="photos/trophy-time.jpg" width="1280" height="960" loading="lazy" alt="Four players on the course holding The Sparky trophy"></a><figcaption>Trophy time at Old Barnwell.</figcaption></figure>
+  </div>
+</section>
+
+<style>
 .ph{margin:0}
 .ph img{display:block;width:100%;height:auto;border-radius:14px;background:var(--line)}
 .ph figcaption{font:600 17px/1.3 'Barlow Condensed',sans-serif;color:var(--mute);margin-top:8px}
@@ -166,7 +220,7 @@ html{scroll-padding-top:64px}
   <figure class="ph wide"><img src="sparky-tee.jpg" width="1400" height="1009" alt="The Sparky trophy on the tee at Old Barnwell while a golfer swings in the background"></figure>
   <div class="tgrid">
     <figure class="ph"><img src="sparky-trophy.jpg" width="900" height="1200" loading="lazy" alt="Close-up of The Sparky trophy, engraved &quot;The Sparky&quot; Old Barnwell"><figcaption>&ldquo;The Sparky,&rdquo; Old Barnwell. Up for grabs along with pride, a year of bragging rights and $100 a man.</figcaption></figure>
-    <figure class="ph"><img src="sparky-champs.jpg" width="1000" height="1000" loading="lazy" alt="The Griswolds, the inaugural Sparky champions, holding the trophy at Old Barnwell"><figcaption>The inaugural champions: The Griswolds.</figcaption></figure>
+    <figure class="ph"><img src="sparky-champs.jpg" width="1000" height="1000" loading="lazy" alt="The Griswolds, the inaugural Sparky champions, holding the trophy at Old Barnwell"><figcaption>The inaugural champions: The Griswolds. The Sparky III went to the Chesters, 193 to 172.</figcaption></figure>
   </div>
 </section>
 
